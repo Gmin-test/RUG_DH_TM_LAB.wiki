@@ -1,1 +1,1 @@
-Welcome to the RUG_DH_TM_LAB-Public wiki!
+Similar names of characters in fiction are a tool to attribute certain traits to literary characters and relationships, for example, they help signify familial ties and relationships. Do individuals from cultures where similar names are uncommon face greater challenges in comprehending the plot, in contrast to those from cultural backgrounds with a tradition of employing similar names within families?
