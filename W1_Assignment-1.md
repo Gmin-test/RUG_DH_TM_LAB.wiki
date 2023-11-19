@@ -1,11 +1,12 @@
-Similar names of characters in fiction are a tool to attribute certain traits to literary characters and relationships, for example, they help signify familial ties and relationships. 
+# Background
+Similar names of characters in fiction are a tool to attribute certain traits to literary characters and relationships, for example, they help signify familial ties and relationships. When used purposefully and wisely, literary names can convey the full idea of the image an author has aimed at presenting to the reader (Manova-Georgieva, 2020). The reader of One Hundred Years of Solitude is inevitably struck by the vast array of recurring names with which Gabriel García Márquez constructs his narrative. There are five characters named _Jos Arcadio_ (Bell-Villada, 1981).
 
 # Research question
 Do individuals from cultures where similar names are uncommon face greater challenges in comprehending the plot, in contrast to those from cultural backgrounds with a tradition of employing similar names within families?
 # Variables
 1. readers from cultures where similar names are less typical and typical (French, Swedish)
 2. readers’ **Subjective Rating of** reading difficulty level
-3. the translated version of One Hundred Years of Solitude
+3. the translated versions of One Hundred Years of Solitude
 # Type of Data 
 1. **The nationality of the reader** which is indicated by the language written in the comments of the translated edition in the same language
 2. **number of readers** who wrote ‘high quality’ review
