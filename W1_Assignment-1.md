@@ -36,3 +36,9 @@ c. Explore participants' personal experiences, cultural influences, and potentia
 a. Use statistical analysis tools to quantify and analyze the quantitative data.
 
 b. Employ thematic analysis for qualitative data to identify recurring themes and patterns.
+
+# Reference
+Bell-Villada, G. H. (1981). Names and Narrative Pattern in" One Hundred Years of Solitude". *Latin American Literary Review*, 37-46.
+
+Manova-Georgieva, Y. (2020). What’s behind a name? origins and meaning of some of the recurrent characters in Terry Pratchett’s Discworld. *ELOPE*, *17*(2), 165–176. https://doi.org/10.4312/elope.17.2.165-176
+
